@@ -1,9 +1,9 @@
-# Módulo 10 - Ejercicios
+# Módulo 10
 
 ## Información del alumno
 
-- **Nombre completo:** Juan Trejo
-- **Correo electrónico:** TU_CORREO@gmail.com
+- **Nombre completo:** Juan Trejo Reyna
+- **Correo electrónico:** jan.reyna.jr@gmail.com
 
 ## Descripción
 
