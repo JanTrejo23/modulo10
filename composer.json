@@ -1,0 +1,19 @@
+{
+    "name": "juanbg/modulo10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Juanbg\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Juan Trejo",
+            "email": "jantrejo-reyna@outlook.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
